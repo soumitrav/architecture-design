@@ -1,0 +1,17 @@
+server:
+  port: 8083
+  servlet:
+    context-path: /
+
+spring:
+  application:
+    name: event-driven
+  jmx:
+    enabled: true
+
+logging:
+  level:
+    root: INFO
+    com.example.eventdriven: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
