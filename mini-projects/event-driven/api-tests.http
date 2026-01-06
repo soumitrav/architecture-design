@@ -1,0 +1,57 @@
+### Event-Driven Application REST API Tests
+### Base URL: http://localhost:8083/api/events
+
+# Test 1: Health Check Endpoint
+GET http://localhost:8083/api/events/health
+Accept: application/json
+
+###
+
+# Test 2: Publish Single Event with Message
+POST http://localhost:8083/api/events/publish?message=TestEvent
+Accept: application/json
+
+###
+
+# Test 3: Publish Event with Custom Message
+POST http://localhost:8083/api/events/publish?message=EventFromRESTClient
+Accept: application/json
+
+###
+
+# Test 4: Publish Event with Another Message
+POST http://localhost:8083/api/events/publish?message=MyCustomEvent
+Accept: application/json
+
+###
+
+# Test 5: Publish Multiple Events (3 events)
+POST http://localhost:8083/api/events/publish-multiple?count=3
+Accept: application/json
+
+###
+
+# Test 6: Publish Multiple Events (5 events)
+POST http://localhost:8083/api/events/publish-multiple?count=5
+Accept: application/json
+
+###
+
+# Test 7: Publish Multiple Events (10 events)
+POST http://localhost:8083/api/events/publish-multiple?count=10
+Accept: application/json
+
+###
+
+# Test 8: Publish with Default Message
+POST http://localhost:8083/api/events/publish
+Accept: application/json
+
+###
+
+# Test 9: Publish Multiple with Default Count (3)
+POST http://localhost:8083/api/events/publish-multiple
+Accept: application/json
+
+###
+
